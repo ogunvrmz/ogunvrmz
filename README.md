@@ -16,7 +16,7 @@
 ### About Me
 
 - 🎓 **Management Information Systems (MIS)** student and **English Teacher**
-- 🐍 Building practical **Python** automation scripts and hardware/audio integrations
+- 🐍 Building practical **Python** automation scripts and hardware integrations
 - 🐧 Exploring **Linux** administration, networking, and **Cybersecurity**
 - 💡 Passionate about bridging education, everyday workflows, and technology
 
